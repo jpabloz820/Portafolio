@@ -1,0 +1,25 @@
+:root {
+  --background: 220 20% 98%;
+  --foreground: 220 20% 9%;
+  --surface: 0 0% 100%;
+  --muted: 220 14% 94%;
+  --muted-foreground: 220 8% 38%;
+  --border: 220 13% 84%;
+  --steel: 207 42% 32%;
+  --steel-foreground: 0 0% 100%;
+  --signal: 151 34% 34%;
+  --signal-foreground: 0 0% 100%;
+}
+
+.dark {
+  --background: 220 18% 8%;
+  --foreground: 210 18% 94%;
+  --surface: 220 16% 11%;
+  --muted: 220 13% 16%;
+  --muted-foreground: 220 8% 68%;
+  --border: 220 12% 23%;
+  --steel: 205 35% 64%;
+  --steel-foreground: 220 18% 8%;
+  --signal: 151 36% 58%;
+  --signal-foreground: 220 18% 8%;
+}

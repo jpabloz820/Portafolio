@@ -1,0 +1,16 @@
+<svg width="640" height="640" viewBox="0 0 640 640" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Placeholder profesional de Juan Pablo Zapata Alvarez</title>
+  <desc id="desc">Ilustracion sobria con iniciales JPZA y trazos tecnicos.</desc>
+  <rect width="640" height="640" rx="28" fill="#F7F9FB"/>
+  <path d="M80 142H560" stroke="#D2DCE4" stroke-width="2"/>
+  <path d="M80 498H560" stroke="#D2DCE4" stroke-width="2"/>
+  <path d="M142 80V560" stroke="#D2DCE4" stroke-width="2"/>
+  <path d="M498 80V560" stroke="#D2DCE4" stroke-width="2"/>
+  <rect x="146" y="146" width="348" height="348" rx="22" fill="#15212B"/>
+  <path d="M200 252H440" stroke="#79B89B" stroke-width="8" stroke-linecap="round"/>
+  <path d="M200 320H372" stroke="#8AA7BC" stroke-width="8" stroke-linecap="round"/>
+  <path d="M200 388H420" stroke="#79B89B" stroke-width="8" stroke-linecap="round"/>
+  <text x="320" y="342" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="92" font-weight="700" fill="#F7F9FB">JP</text>
+  <circle cx="146" cy="146" r="8" fill="#79B89B"/>
+  <circle cx="494" cy="494" r="8" fill="#8AA7BC"/>
+</svg>
